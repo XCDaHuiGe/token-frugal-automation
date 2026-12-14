@@ -1,0 +1,2 @@
+# Token-Efficient Skills V2.0 — 仅依赖 Python 3.8+ 标准库，无第三方包。
+# No third-party dependencies. (此文件仅为满足部分 CI/平台的 requirements.txt 约定)

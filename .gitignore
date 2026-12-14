@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Runtime artifacts (审计/迁移产物，不入库)
+skill/output/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
